@@ -2,9 +2,9 @@ Welcome to the MemKit wiki!
 
 # Get Started
 ```python
-from memkit import Memory
+from memkit import memory
 
-mem = Memory('ac_client.exe')
+mem = memory('ac_client.exe')
 ```
 
 ## Get Module
