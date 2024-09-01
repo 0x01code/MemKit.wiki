@@ -44,3 +44,9 @@ mem.patch(address, b'\xFF\x08')
 ```python
 mem.nop(address, 2)
 ```
+
+## Pattern scan
+```python
+address = mem.pattern_scan(module, 'FF 08 8D 44 ?? 1C 50')
+mem.patch(address, b'\xFF\x00')
+```
